@@ -1,8 +1,10 @@
 # Visualizations
 
-Step-by-step drawings of C, for 42 students and anyone learning the language, that show what the code does in memory:
+Step-by-step drawings of C and of the computer that runs it, for 42 students and anyone learning, that show what the code
+does in memory:
 
 - **[C fundamentals](#c-fundamentals):** bits, data types, pointers, arrays, strings and vectors.
+- **[The computer](#the-computer):** from a grain of sand to logic gates, memory, programs and the cache.
 - **[42 projects](#42-projects):** `libft`, `ft_printf`, `get_next_line` and `push_swap`, function by function.
 - **Code next to the picture:** most sections put the code beside the memory it changes, before and after.
 - **Common mistakes:** the fundamentals and `libft` drawings end with a summary that lists the usual errors.
@@ -56,6 +58,14 @@ Start here if C is new to you, in this order:
 | [Data types](https://excalidraw.com/#url=https://raw.githubusercontent.com/rabeloivan/visualizations/main/c-fundamentals/2-data-types.excalidraw) | Integers, `char`, `bool`, `float`, `size_t`, overflow and conversions |
 | [Pointers, arrays, strings and vectors](https://excalidraw.com/#url=https://raw.githubusercontent.com/rabeloivan/visualizations/main/c-fundamentals/3-pointers-arrays-strings-vectors.excalidraw) | Addresses, pointers to pointers, `argv` and an array that grows |
 
+### The Computer
+
+What is under the code. It can be read before or after C, and it refers to the C fundamentals for some details.
+
+| Drawing | What it explains |
+| --- | --- |
+| [How a computer works](https://excalidraw.com/#url=https://raw.githubusercontent.com/rabeloivan/visualizations/main/computer/how-a-computer-works.excalidraw) | Transistors, logic gates, addition, memory, instructions, the clock and the cache |
+
 ### 42 Projects
 
 These drawings contain the code of a finished solution. If you are doing the project, try it yourself first.
@@ -77,6 +87,8 @@ The code of three of them is public: [libft](https://github.com/rabeloivan/libft
 ## Acknowledgments
 
 These visualizations were made with [Claude](https://claude.com) and [Excalidraw](https://excalidraw.com).
+
+[How a computer works](#the-computer) is based on a [video by Charles Zheng](https://www.instagram.com/p/Dev8BHVBea_/).
 
 ## License
 
